@@ -464,7 +464,7 @@ ninja.data = [{
         title: 'LinkedIn',
         section: 'Socials',
         handler: () => {
-          window.open("https://www.linkedin.com/in/csaba-abby-petre-3618708a", "_blank");
+          window.open("https://www.linkedin.com/in/abby-csaba-petre-3618708a", "_blank");
         },
       },{
         id: 'social-researchgate',

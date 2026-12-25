@@ -3,12 +3,12 @@
 # -----------------------------------------------------------------------------
 
 title: blank # the website title (if blank, full name will be used instead)
-first_name: Csaba
-middle_name: (Abby)
+first_name: Abby
+middle_name: (Csaba)
 last_name: Petre
 contact_note:
 description: >
-  Portfolio of Csaba Petre — ML/CV engineer, embedded systems developer, and startup co-founder.
+  Portfolio of Abby (Csaba) Petre — ML/CV engineer, embedded systems developer, and startup co-founder.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
 keywords: machine-learning, computer-vision, embedded-systems, robotics, portfolio

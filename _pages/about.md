@@ -6,7 +6,7 @@ subtitle: ML/CV/AI Developer · Technical Lead · Startup Enterpreneur
 
 profile:
   align: right
-  image: linkedin-2-may-26.jpeg
+  image: profile-1.jpg
   image_circular: false
   more_info:
 
